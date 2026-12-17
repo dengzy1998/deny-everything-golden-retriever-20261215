@@ -3,14 +3,17 @@
 
 One editorial cartoon, written to $MAKEFUN_OUTPUT_DIR/entry.png.
 
-The dog sits upright like royalty in a rust-red sofa whose seat
-cushion has burst along a jagged seam, torn flaps hanging open.
-White stuffing drifts over both armrests, the floor lamp and the
-crooked picture frame, and trails across the floorboards in
-pawprints. One fluff tuft sits on the dog's head like a wig. One
-front paw is raised in a calm "stop -- nothing happened" gesture,
-chin lifted, eyes half-lidded and looking away with smug innocence,
-while the other paw plants itself firmly on the torn cushion.
+Version 2, after blind round 2 placed version 1 at #121 of 6,998:
+the dog is now much larger in frame, dead-center in the exploded
+crater of a rust-red sofa, white stuffing erupting around it. One
+small fluff tuft perches on its head like a hat. One front paw is
+raised toward the viewer in a calm "stop" gesture, paw pad out,
+while the other plants itself firmly on the torn cushion. The face
+is a clean smug grin, eyes half-lidded and looking innocently
+away, and a speech bubble asks "WHO, ME?" Supporting evidence
+testifies against it: a crooked empty picture frame, a fluff-
+dusted floor lamp, a popping spring, and pawprints in spilled
+fluff trailing across the floorboards to the dog.
 
 The cartoon ships beside this file as deny.png and is located
 through __file__, so the program runs from any working directory,

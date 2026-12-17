@@ -14,29 +14,29 @@ dog who is certain nothing happened.
 
 ## The gag
 
-Everything in the frame testifies against the dog. The seat cushion
-has burst along a jagged seam and its torn flaps hang open. Stuffing
-drifts over both armrests, settles on the floor lamp and the crooked
-picture frame, and trails across the floorboards in pawprints. A
-tuft of fluff sits on the dog's head like a wig.
+Everything in the frame testifies against the dog. It sits huge and
+proud in the exploded crater of a rust-red sofa, white stuffing
+erupting around it, a small fluff tuft perched on its head like a
+hat. A crooked empty picture frame, a fluff-dusted floor lamp, a
+popping spring and pawprints in spilled fluff all point one way.
 
-The dog denies all of it. It sits upright like royalty, chin lifted,
-eyes half-lidded and aimed somewhere else entirely. One front paw
-rises in a calm "stop -- nothing happened" gesture. The other paw
-plants itself firmly on the torn cushion, as if that settled the
-matter. The burst seam, the drift of fluff, the chosen seat and the
-expression carry the whole joke; there is no caption because none is
-needed.
+The dog denies all of it. One front paw rises toward the viewer in
+a calm "stop" gesture, paw pad out. The other plants itself firmly
+on the torn cushion. Eyes half-lidded, grin smug, gaze aimed
+somewhere else entirely, it asks: "WHO, ME?"
 
 ## How it was picked
 
-Three concepts were built -- this raised-paw denial, a close-up
-side-eye portrait, and a wide shot with a wagging tail betraying an
-innocent face -- and dueled locally with the competition's verbatim
-judge prompt and its named judge model, z-ai/glm-5.3-flash, against
-the strongest live entry in both orders. The raised paw won its real
-verdict; the close-up's cushion read as leaves, and the wide shot's
-dog was too small to carry the expression at thumbnail size.
+Version 1 (a smaller raised-paw dog, no speech bubble) placed #356
+in blind round 1 and #121 of 6,998 in round 2, outside the 10 paid
+places, so version 2 was built from the round-2 neighbours: bigger
+dog, denial itself as the punchline, simple staging. A first v2
+("I PLEAD THE FIFTH", fluff wig and moustache) beat the #116
+neighbour but lost to v1 -- the costume cluttered the charm -- so it
+was reworked once into this cleaner "WHO, ME?" version. Dueled
+locally with the competition's verbatim judge prompt and its named
+judge model, z-ai/glm-5.3-flash, in both orders, it beat both v1
+and the strongest round-2 neighbour on every real verdict returned.
 
 ## Run
 
